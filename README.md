@@ -62,21 +62,21 @@ The Planning Worksheet (for purchased items) and MPS/MRP runs respect three Item
 | Item List EOQ Ext | Page Extension | 50201 |
 | EOQ Calculator | Permission Set | 50200 |
 
-Object ID range: 50200 to 50299. Does not conflict with [bc-safety-stock](https://github.com/GmsoftLtd/bc-safety-stock) which uses 50100 to 50199.
+Object ID range: 50200 to 50299. Does not conflict with [bc-safety-stock](https://github.com/grigoriosmavrogeorgis/bc-safety-stock) which uses 50100 to 50199.
 
 ## Installation
 
 ### Developer or sandbox
 
 ```bash
-git clone https://github.com/GmsoftLtd/bc-eoq-calculator
+git clone https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator
 ```
 
 Open the folder in VS Code with the AL Language extension. Confirm the app.json ID range does not conflict with anything else in your tenant. Press F5 to publish and launch.
 
 ### Production tenant
 
-1. Download a release `.app` file from the [Releases page](https://github.com/GmsoftLtd/bc-eoq-calculator/releases), or build one from source
+1. Download a release `.app` file from the [Releases page](https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator/releases), or build one from source
 2. Upload via Extension Management → Manage → Upload Extension
 3. Open **Search → EOQ Setup**, configure Ordering Cost, Holding Rate, and Write Target
 4. Open one item, click **Calculate EOQ (Wilson)** on the Item Card, verify the calculation looks sensible
@@ -139,10 +139,10 @@ The Wilson formula assumes steady demand and a constant unit cost. It is not app
 
 Part of a set of free, open-source BC tools by GMSOFT:
 
-- [bc-safety-stock](https://github.com/GmsoftLtd/bc-safety-stock) — Z-score safety stock calculator (how much buffer to hold)
+- [bc-safety-stock](https://github.com/grigoriosmavrogeorgis/bc-safety-stock) — Z-score safety stock calculator (how much buffer to hold)
 - **bc-eoq-calculator** (you are here) — Wilson EOQ calculator (how much to order)
-- [bc-reorder-point](https://github.com/GmsoftLtd/bc-reorder-point) — reorder point calculator (when to order)
-- [bc-ValueEntryGL-Audit](https://github.com/GmsoftLtd/bc-ValueEntryGL-Audit) — inventory-to-G/L audit
+- [bc-reorder-point](https://github.com/grigoriosmavrogeorgis/bc-reorder-point) — reorder point calculator (when to order)
+- [bc-ValueEntryGL-Audit](https://github.com/grigoriosmavrogeorgis/bc-ValueEntryGL-Audit) — inventory-to-G/L audit
 
 Together the first three cover the full deterministic-replenishment math for BC.
 
